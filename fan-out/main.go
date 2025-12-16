@@ -24,5 +24,7 @@ func main() {
 		vals = append(vals, val)
 	}
 
+	// doesn't necessarily to close channel here. since goroutines are not kept waiting(using channel with range operator).
+
 	fmt.Println("All works done:", len(vals))
 }
